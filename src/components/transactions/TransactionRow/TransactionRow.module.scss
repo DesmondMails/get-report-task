@@ -1,0 +1,74 @@
+@use '../../../styles/variables' as *;
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 16px;
+  background: $color-surface;
+  text-align: left;
+  transition: background-color 0.12s ease;
+
+  &:not(:last-child) {
+    border-bottom: 1px solid $color-border;
+  }
+
+  &:active {
+    background-color: #f5f5f5;
+  }
+}
+
+.meta {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0; // allow text-overflow to work inside flex child
+}
+
+.name {
+  font-size: 15px;
+  font-weight: 500;
+  color: $color-text-primary;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.description {
+  font-size: 12px;
+  color: $color-text-secondary;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.date {
+  font-size: 12px;
+  color: $color-text-secondary;
+}
+
+.trailing {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.amount {
+  font-size: 15px;
+  font-weight: 500;
+  color: $color-text-primary;
+}
+
+.amountPositive {
+  // payments look visually distinct from expenses in some designs;
+  // keeping black here to match the provided mock
+  color: $color-text-primary;
+}
+
+.chevron {
+  font-size: 11px;
+  color: $color-text-tertiary;
+}

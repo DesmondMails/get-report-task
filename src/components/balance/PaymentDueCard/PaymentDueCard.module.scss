@@ -1,0 +1,43 @@
+@use '../../../styles/variables' as *;
+
+.card {
+  background: $color-surface;
+  border-radius: $radius-lg;
+  padding: 14px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  box-shadow: $shadow;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.title {
+  font-size: 12px;
+  font-weight: 600;
+  color: $color-text-primary;
+}
+
+.description {
+  font-size: 11px;
+  color: $color-text-secondary;
+  line-height: 1.4;
+}
+
+.checkCircle {
+  align-self: flex-end;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #e9e9eb;
+  font-size: 15px;
+  color: $color-text-secondary;
+}

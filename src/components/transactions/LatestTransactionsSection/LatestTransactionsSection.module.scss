@@ -1,0 +1,19 @@
+@use '../../../styles/variables' as *;
+
+.section {
+  padding: 8px 16px 32px;
+}
+
+.heading {
+  font-size: 20px;
+  font-weight: 700;
+  color: $color-text-primary;
+  margin-bottom: 12px;
+}
+
+.list {
+  background: $color-surface;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  box-shadow: $shadow;
+}

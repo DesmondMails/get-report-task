@@ -1,0 +1,116 @@
+{
+  "transactions": [
+    {
+      "id": "t1",
+      "type": "Credit",
+      "amount": 14.06,
+      "transactionName": "Apple",
+      "transactionDescription": "Card Number Used",
+      "date": "2026-04-06T14:30:00Z",
+      "pending": true,
+      "authorizedUser": "Diana",
+      "icon": "apple",
+      "cardLabel": "Chase Sapphire Preferred"
+    },
+    {
+      "id": "t2",
+      "type": "Payment",
+      "amount": 174.00,
+      "transactionName": "Payment",
+      "transactionDescription": "From JPMorgan Chase Bank National",
+      "date": "2026-04-05T09:00:00Z",
+      "pending": false,
+      "icon": "bank",
+      "cardLabel": "Chase Sapphire Preferred"
+    },
+    {
+      "id": "t3",
+      "type": "Credit",
+      "amount": 3.24,
+      "transactionName": "Apple",
+      "transactionDescription": "Card Number Used",
+      "date": "2026-04-05T16:15:00Z",
+      "pending": false,
+      "authorizedUser": "Diana",
+      "icon": "apple",
+      "cardLabel": "Chase Sapphire Preferred"
+    },
+    {
+      "id": "t4",
+      "type": "Payment",
+      "amount": 99.71,
+      "transactionName": "Payment",
+      "transactionDescription": "From JPMorgan Chase Bank National",
+      "date": "2026-04-04T11:30:00Z",
+      "pending": false,
+      "icon": "bank",
+      "cardLabel": "Chase Sapphire Preferred"
+    },
+    {
+      "id": "t5",
+      "type": "Payment",
+      "amount": 73.58,
+      "transactionName": "Payment",
+      "transactionDescription": "From JPMorgan Chase Bank National",
+      "date": "2026-04-03T08:45:00Z",
+      "pending": false,
+      "icon": "bank",
+      "cardLabel": "Chase Sapphire Preferred"
+    },
+    {
+      "id": "t6",
+      "type": "Credit",
+      "amount": 21.61,
+      "transactionName": "IKEA",
+      "transactionDescription": "Round Rock, TX",
+      "date": "2022-10-01T13:20:00Z",
+      "pending": false,
+      "icon": "home",
+      "cardLabel": "Chase Sapphire Preferred"
+    },
+    {
+      "id": "t7",
+      "type": "Credit",
+      "amount": 73.58,
+      "transactionName": "Target",
+      "transactionDescription": "Cedar Park, TX",
+      "date": "2022-10-02T15:00:00Z",
+      "pending": false,
+      "icon": "target",
+      "cardLabel": "Chase Sapphire Preferred"
+    },
+    {
+      "id": "t8",
+      "type": "Credit",
+      "amount": 8.45,
+      "transactionName": "Starbucks",
+      "transactionDescription": "Cedar Park, TX",
+      "date": "2026-03-15T08:10:00Z",
+      "pending": false,
+      "icon": "coffee",
+      "cardLabel": "Chase Sapphire Preferred"
+    },
+    {
+      "id": "t9",
+      "type": "Credit",
+      "amount": 56.00,
+      "transactionName": "Amazon",
+      "transactionDescription": "Online Purchase",
+      "date": "2026-03-10T20:30:00Z",
+      "pending": false,
+      "icon": "amazon",
+      "cardLabel": "Chase Sapphire Preferred"
+    },
+    {
+      "id": "t10",
+      "type": "Credit",
+      "amount": 15.99,
+      "transactionName": "Netflix",
+      "transactionDescription": "Subscription",
+      "date": "2026-02-28T12:00:00Z",
+      "pending": false,
+      "icon": "tv",
+      "cardLabel": "Chase Sapphire Preferred"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+@use '../../styles/variables' as *;
+
+.frame {
+  max-width: $mobile-max-width;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: $color-bg;
+
+  @media (min-width: #{$mobile-max-width + 1px}) {
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.25);
+  }
+}
+
+.summaryGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 16px 16px 4px;
+
+  > :nth-child(2) {
+    grid-row: span 2;
+  }
+}
